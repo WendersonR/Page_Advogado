@@ -1,0 +1,29 @@
+.btn-contato a{
+    box-shadow: 0 6px 15px rgba(227,176,9,0.35);
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 6px 100px;
+    border-radius: 16px;
+    margin-left: 100px;
+    margin-top: 30px;
+
+    background: linear-gradient(to right, #FFC402, #AA8303);
+
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-contato a:hover{
+    transform:scale(1.1);
+    background: linear-gradient(to right, #AA8303, #FFC402);
+}
+
+.btn-contato a i{
+    font-size: 20px;
+    color: #25D366;
+}

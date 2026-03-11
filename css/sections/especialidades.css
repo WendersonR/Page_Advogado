@@ -1,0 +1,12 @@
+.especialidades{
+    padding: 80px 6%;
+    background: linear-gradient(180deg, #000000, #121212);
+}
+
+.especialidades h2{
+    text-align: center;
+    color: var(--cor-quintaria);
+    font-size: 32px;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}

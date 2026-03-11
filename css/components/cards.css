@@ -1,0 +1,60 @@
+.especialidades-cards{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.especialidades-cards .cards{
+    background: linear-gradient(180deg, #141414, #0f0f0f);
+    border: 1px solid rgba(227, 176, 9, 0.4);
+    padding: 40px 30px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/*LINHA DECORATIVA*/
+.cards::before{
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: var(--cor-terciaria);
+    margin: 0 auto 20px;
+}
+
+.cards i{
+    font-size: 34px;
+    color: var(--cor-quaternaria);
+    font-weight: 600;
+    margin: 0 auto 15px auto;
+    display: block;
+}
+
+.cards h3{
+    color: var(--cor-terciaria);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.cards p{
+    color: var(--cor-quintaria);
+    font-size: 14px;
+    line-height: 22px;
+}
+
+
+.especialidades-cards .cards .card-inner{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.especialidades-cards .cards .card-inner:hover{
+    transform: translateY(-8px) scale(1.02);
+    
+}

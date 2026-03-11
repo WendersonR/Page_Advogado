@@ -1,0 +1,19 @@
+/* REVEAL PADRÃO */
+.reveal{
+    opacity: 0;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    will-change: opacity, transform;
+}
+
+.reveal-left{
+    transform: translate3d(-60px, 0, 0);
+}
+
+.reveal-right{
+    transform: translate3d(60px, 0, 0);
+}
+
+.reveal.active{
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}

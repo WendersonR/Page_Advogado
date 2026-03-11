@@ -1,0 +1,425 @@
+/*ESTILO GERAL*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*Cores*/
+:root{
+    --cor-primaria:#000000;
+    --cor-secundaria:#E3B009;
+    --cor-terciaria:#FFC402;
+    --cor-quaternaria:#AA8303;
+    --cor-quintaria:#FFFFFF;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* EFEITO SCROLL */
+.reveal{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fundo do site */
+body{
+    background-color:var(--cor-primaria);
+}
+
+/* Centraliza conteúdo */
+.home{
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+
+/* Header */
+header{
+    background-color:var(--cor-primaria);
+    padding:5px 0%;
+    
+}
+
+/* Logo */
+.logo img{
+    width:120px;
+    transition: 0.3s;
+}
+
+.logo img:hover{
+    transform:scale(1.2);
+    display:inline-block;
+}
+
+/* Menu */
+.menu-desk ul{
+    list-style:none;
+    display:flex;
+    gap:80px;
+
+}
+
+.menu-desk a{
+    color: var(--cor-quintaria);
+    text-decoration:none;
+    font-size:18px;
+    font-weight: 500;
+    margin-left: 100px;
+}
+
+.menu-desk a:hover{
+    color:var(--cor-secundaria);
+}
+
+
+/*botão whatsapp*/
+.btn-whatsapp a{
+    margin-left: 100px;
+    font-size:20px;
+    color:#25D366;
+    transition:0.3s;
+}
+
+.btn-whatsapp a:hover{
+    transform:scale(1.2);
+    display:inline-block;
+}
+
+/*HERO*/
+
+.hero{
+    height: 100vh;
+    background-image: url("images/fundo.png");
+
+    background-size: cover;
+    background-position: center top;
+
+    display: flex;
+    align-items: center;
+
+}
+
+.hero-text{
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    max-width: 600px;
+    margin-left: 200px;
+    color: var(--cor-quintaria);
+}
+
+.hero-text img{
+    width: 200px;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.hero-text img:hover{
+    transform:scale(1.2);
+    display:inline-block;
+}
+
+.hero-logo-nome{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 30px;
+}
+
+.nome h1{
+    margin: 0;
+}
+
+.hero-text h1{
+    font-size: 24px;
+    line-height: 48px;
+}
+
+.hero-text .nome h2{
+    margin-left: 40px;
+    font-size: 24px;
+}
+
+
+.hero-text .nome p{
+    color: var(--cor-secundaria);
+    font-size: 10px;
+    margin-top: 10px;
+    margin-left: 12px;
+}
+
+.hero-text2 h3{
+    font-size: 52px;
+    margin-top: 40px;
+}
+
+.hero-text2 p{
+    margin-bottom: 20px;
+}
+
+
+.btn-contato a{
+    box-shadow: 0 6px 15px rgba(227,176,9,0.35);
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 6px 100px;
+    border-radius: 16px;
+    margin-left: 100px;
+    margin-top: 30px;
+
+    background: linear-gradient(to right, #FFC402, #AA8303);
+
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-contato a:hover{
+    transform:scale(1.1);
+    background: linear-gradient(to right, #AA8303, #FFC402);
+}
+
+.btn-contato a i{
+    font-size: 20px;
+    color: #25D366;
+}
+
+/*ESPECIALIDADES*/
+.especialidades{
+    padding: 80px 6%;
+    background: linear-gradient(180deg, #000000, #121212);
+}
+
+.especialidades h2{
+    text-align: center;
+    color: var(--cor-quintaria);
+    font-size: 32px;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+.especialidades-cards{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.especialidades-cards .cards{
+    background: linear-gradient(180deg, #141414, #0f0f0f);
+    border: 1px solid rgba(227, 176, 9, 0.4);
+    padding: 40px 30px;
+    border-radius: 12px;
+    align-items: center;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/*LINHA DECORATIVA*/
+.cards::before{
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: var(--cor-terciaria);
+    margin: 0 auto 20px;
+}
+
+.cards i{
+    font-size: 34px;
+    color: var(--cor-quaternaria);
+    font-weight: 600;
+    margin: 0 auto 15px auto;
+    display: block;
+}
+
+.cards h3{
+    color: var(--cor-terciaria);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.cards p{
+    color: var(--cor-quintaria);
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.cards:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(227,176,9,0.15);
+}
+
+
+/*Especialidades*/
+.sobre{
+    padding: 80px 6%;
+    background: linear-gradient(180deg, #000000, #121212);
+
+}
+
+.sobre h2{
+    text-align: center;
+    color: var(--cor-terciaria);
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    
+}
+
+.sobre p{
+    text-align: center;
+    color: var(--cor-quintaria);
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+.sobre h3{
+    text-align: center;
+    color: var(--cor-terciaria);
+    font-size: 28px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    letter-spacing: 4px;
+}
+
+.sobre-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.sobre-img img{
+    width: 307px;
+    height: 388px;
+    border-top-left-radius: 16px;
+    border: 1px solid rgba(227, 176, 9, 0.4);
+}
+
+.sobre-img h2{
+    text-align: center;
+    color: var(--cor-terciaria);
+    font-size: 28px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+.sobre-img p{
+    text-align: center;
+    color: var(--cor-quintaria);
+    font-size: 14px;
+    line-height: 22px;
+    display: flex;
+}
+
+.sobre .sobre-descricao{
+    height: 388px;
+    width: 450px;
+    background: linear-gradient(180deg, #141414, #0f0f0f);
+    border: 1px solid rgba(227, 176, 9, 0.4);
+    padding: 40px 30px;
+    border-bottom-right-radius: 16px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-left: 10px;
+}
+
+.sobre-descricao::before{
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: var(--cor-terciaria);
+    margin: 0 auto 20px;
+}
+
+.sobre .btn-contato{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-right: 100px;
+}
+
+/*CONTATO*/
+.contato {
+    padding: 20px 6%;
+    background: linear-gradient(180deg, #0f0f0f, #141414);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contato::before{
+    content: "";
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--cor-terciaria);
+    margin: 0 auto 20px;
+}
+
+.contato h3{
+    text-align: center;
+    color: var(--cor-terciaria);
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.contato .contato-icons{
+    padding: 10px 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contato i{
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.contato i:hover{
+    transform:scale(1.2);
+    display:inline-block;
+}
+
+.contato .telefone{
+    color: #FFC402;
+}
+
+.contato .Whatsapp{
+    color: #25D366;
+}
+
+.contato .instagram{
+    color: #f003f8;
+}
+
+.contato .email{
+    color: var(--cor-quintaria);
+}

@@ -1,0 +1,17 @@
+
+
+.contato .telefone{
+    color: #FFC402;
+}
+
+.contato .Whatsapp{
+    color: #25D366;
+}
+
+.contato .instagram{
+    color: #f003f8;
+}
+
+.contato .email{
+    color: var(--cor-quintaria);
+}

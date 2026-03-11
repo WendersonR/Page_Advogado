@@ -1,0 +1,44 @@
+/*CONTATO*/
+.contato {
+    padding: 20px 6%;
+    background: linear-gradient(180deg, #0f0f0f, #141414);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contato::before{
+    content: "";
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--cor-terciaria);
+    margin: 0 auto 20px;
+}
+
+.contato h3{
+    text-align: center;
+    color: var(--cor-terciaria);
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+
+.contato .contato-icons{
+    padding: 10px 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contato i{
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.contato i:hover{
+    transform:scale(1.2);
+    display:inline-block;
+}

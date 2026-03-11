@@ -1,0 +1,19 @@
+/* BASE */
+@import url("css/base/reset.css");
+@import url("css/base/variaveis.css");
+
+/* LAYOUT */
+@import url("css/layout/header.css");
+@import url("css/layout/footer.css");
+
+/* COMPONENTES */
+@import url("css/components/buttons.css");
+@import url("css/components/cards.css");
+
+/* SEÇÕES */
+@import url("css/sections/hero.css");
+@import url("css/sections/especialidades.css");
+@import url("css/sections/sobre.css");
+@import url("css/sections/contato.css");
+
+@import url("css/effects/scroll-reveal.css");

@@ -1,0 +1,15 @@
+:root{
+    --cor-primaria:#000000;
+    --cor-secundaria:#E3B009;
+    --cor-terciaria:#FFC402;
+    --cor-quaternaria:#AA8303;
+    --cor-quintaria:#FFFFFF;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:var(--cor-primaria);
+}
