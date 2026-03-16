@@ -57,3 +57,16 @@ header{
     display:inline-block;
 }
 
+.menu-mobile-btn{
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.menu-mobile-btn span{
+    width: 30px;
+    height: 3px;
+    background: var(--cor-quintaria);
+}
+

@@ -1,17 +1,19 @@
+// seleciona todos os elementos com a classe reveal
 const reveals = document.querySelectorAll('.reveal');
 
-function revealOnScroll() {
-    const windowHeight = window.innerHeight;
-    const revealPoint = 120;
+function scrollReveal() {
+    reveals.forEach(el => {
+        const elementTop = el.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
 
-    reveals.forEach(element => {
-        const elementTop = element.getBoundingClientRect().top;
-
-        if (elementTop < windowHeight - revealPoint) {
-            element.classList.add('active');
+        if (elementTop < windowHeight - 100) {
+            el.classList.add('active');
         }
     });
 }
 
-window.addEventListener('scroll', revealOnScroll);
-revealOnScroll(); // executa ao carregar a página
+// escuta o scroll da página
+window.addEventListener('scroll', scrollReveal);
+
+// executa ao carregar a página
+scrollReveal();

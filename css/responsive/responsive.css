@@ -1,0 +1,28 @@
+@media(max-width: 768px){
+    .menu-desk{
+        display: none;
+    }
+
+    .menu-mobile-btn{
+        display: flex;
+    }
+
+    .menu-mobile{
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background: var(--cor-primaria);
+        padding: 60px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: 0.4s;
+        z-index: 999;
+    }
+
+    .menu-mobile.active{
+        right: 0;
+    }
+}

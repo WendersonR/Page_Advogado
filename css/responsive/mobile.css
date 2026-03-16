@@ -1,0 +1,20 @@
+@media (max-width: 768px) {
+
+    .menu-desk {
+      display: none;
+    }
+  
+    .hero {
+      height: auto;
+      padding: 60px 20px;
+    }
+  
+    .especialidades-cards {
+      grid-template-columns: 1fr;
+    }
+  
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
