@@ -1,5 +1,56 @@
-@media (min-width: 1200px) {
+/* ============================================
+   LAPTOP - 1025px até 1439px
+   ============================================ */
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    /* HERO */
     .hero-text {
-      max-width: 700px;
+        max-width: 550px;
+        margin-left: 8%;
     }
-  }
+
+    .hero-text img {
+        width: 170px;
+    }
+
+    .hero-text2 h3 {
+        font-size: clamp(36px, 4vw, 48px);
+    }
+
+    /* ESPECIALIDADES */
+    .especialidades-cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    /* SOBRE */
+    .sobre-img img {
+        width: 280px;
+        height: 360px;
+    }
+
+    .sobre .sobre-descricao {
+        width: 400px;
+        min-height: 360px;
+    }
+}
+
+/* ============================================
+   DESKTOP GRANDE - 1440px+
+   ============================================ */
+@media (min-width: 1440px) {
+
+    .hero-text {
+        max-width: 700px;
+        margin-left: 12%;
+    }
+
+    .hero-text2 h3 {
+        font-size: 52px;
+    }
+
+    .especialidades-cards {
+        max-width: 1400px;
+    }
+}
+

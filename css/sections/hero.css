@@ -13,7 +13,8 @@
 .hero-text{
     text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
     max-width: 600px;
-    margin-left: 200px;
+    margin-left: 10%;
+    padding: 0 20px;
     color: var(--cor-quintaria);
 }
 

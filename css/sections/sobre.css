@@ -7,7 +7,7 @@
 .sobre h2{
     text-align: center;
     color: var(--cor-terciaria);
-    font-size: 32px;
+    font-size: clamp(22px, 4vw, 32px);
     margin-bottom: 20px;
     letter-spacing: 2px;
     
@@ -16,7 +16,7 @@
 .sobre p{
     text-align: center;
     color: var(--cor-quintaria);
-    font-size: 14px;
+    font-size: clamp(13px, 2vw, 14px);
     line-height: 22px;
     margin-bottom: 50px;
     margin-top: 20px;
@@ -25,7 +25,7 @@
 .sobre h3{
     text-align: center;
     color: var(--cor-terciaria);
-    font-size: 28px;
+    font-size: clamp(20px, 3.5vw, 28px);
     margin-bottom: 50px;
     margin-top: 20px;
     letter-spacing: 4px;
@@ -35,7 +35,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     margin-bottom: 50px;
+    gap: 0;
 }
 
 
@@ -44,12 +46,14 @@
     height: 388px;
     border-top-left-radius: 16px;
     border: 1px solid rgba(227, 176, 9, 0.4);
+    max-width: 100%;
+    object-fit: cover;
 }
 
 .sobre-img h2{
     text-align: center;
     color: var(--cor-terciaria);
-    font-size: 28px;
+    font-size: clamp(20px, 3vw, 28px);
     margin-bottom: 20px;
     margin-top: 20px;
     letter-spacing: 2px;
@@ -64,8 +68,9 @@
 }
 
 .sobre .sobre-descricao{
-    height: 388px;
-    width: 450px;
+    min-height: 388px;
+    width: 100%;
+    max-width: 450px;
     background: linear-gradient(180deg, #141414, #0f0f0f);
     border: 1px solid rgba(227, 176, 9, 0.4);
     padding: 40px 30px;
@@ -90,5 +95,4 @@
     display: flex;
     justify-content: center;
     margin-top: 50px;
-    margin-right: 100px;
 }

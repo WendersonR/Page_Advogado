@@ -1,20 +1,255 @@
+/* ============================================
+   MOBILE - até 768px
+   ============================================ */
 @media (max-width: 768px) {
 
+    /* HEADER / MENU */
     .menu-desk {
-      display: none;
+        display: none;
     }
-  
+
+    .menu-mobile-btn {
+        display: flex;
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1001;
+    }
+
+    .menu-mobile {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        max-width: 300px;
+        height: 100vh;
+        background: var(--cor-primaria);
+        padding: 80px 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        transition: 0.4s ease;
+        z-index: 999;
+        box-shadow: -5px 0 20px rgba(0,0,0,0.5);
+    }
+
+    .menu-mobile.active {
+        right: 0;
+    }
+
+    .menu-mobile a {
+        color: var(--cor-quintaria);
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(227, 176, 9, 0.2);
+    }
+
+    .menu-mobile a:hover {
+        color: var(--cor-secundaria);
+    }
+
+    .menu-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0,0,0,0.7);
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.4s ease;
+        z-index: 998;
+    }
+
+    .menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .menu-close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        color: var(--cor-quintaria);
+        font-size: 28px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    .home {
+        padding: 0 10px;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    .btn-whatsapp {
+        display: none;
+    }
+
+    .btn-whatsapp a {
+        margin-left: 0;
+        font-size: 18px;
+    }
+
+    /* HERO */
     .hero {
-      height: auto;
-      padding: 60px 20px;
+        min-height: auto;
+        padding: 100px 20px 60px;
+        background-position: center center;
     }
-  
+
+    .hero-text {
+        margin-left: 0;
+        padding: 0;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-logo-nome {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .hero-text img {
+        width: 120px;
+        margin-right: 0;
+    }
+
+    .nome h1 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .hero-text .nome h2 {
+        margin-left: 0;
+        font-size: 20px;
+    }
+
+    .hero-text .nome p {
+        margin-left: 0;
+        font-size: 9px;
+    }
+
+    .hero-text2 h3 {
+        font-size: clamp(24px, 7vw, 36px);
+        margin-top: 20px;
+        line-height: 1.2;
+    }
+
+    .hero-text2 p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    /* ESPECIALIDADES */
+    .especialidades {
+        padding: 60px 4%;
+    }
+
+    .especialidades h2 {
+        font-size: clamp(20px, 5vw, 28px);
+        margin-bottom: 40px;
+    }
+
     .especialidades-cards {
-      grid-template-columns: 1fr;
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
-  
+
+    .cards {
+        padding: 30px 20px;
+    }
+
+    .cards h3 {
+        font-size: 16px;
+    }
+
+    /* SOBRE */
+    .sobre {
+        padding: 60px 4%;
+    }
+
+    .sobre h2 {
+        font-size: clamp(18px, 5vw, 24px);
+    }
+
+    .sobre p {
+        font-size: 13px;
+        line-height: 20px;
+        margin-bottom: 30px;
+    }
+
+    .sobre h3 {
+        font-size: clamp(16px, 4vw, 22px);
+        margin-bottom: 30px;
+    }
+
+    .sobre-img {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .sobre-img img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        border-radius: 16px 16px 0 0;
+    }
+
+    .sobre .sobre-descricao {
+        width: 100%;
+        max-width: 280px;
+        margin-left: 0;
+        border-radius: 0 0 16px 16px;
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    .sobre-img h2 {
+        font-size: 20px;
+    }
+
+    .sobre-img p {
+        font-size: 13px;
+    }
+
+    .sobre .btn-contato {
+        margin-top: 30px;
+    }
+
+    /* CONTATO / FOOTER */
+    .contato {
+        padding: 30px 4%;
+    }
+
+    .contato h3 {
+        font-size: 18px;
+    }
+
+    .contato-icons {
+        gap: 25px;
+    }
+
+    .contato i {
+        font-size: 24px;
+    }
+
+    /* BOTÕES */
+    .btn-contato a {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    /* ANIMAÇÕES - desativar no mobile para performance */
     .reveal {
-      opacity: 1;
-      transform: none;
+        opacity: 1;
+        transform: none;
     }
-  }
+}
+
